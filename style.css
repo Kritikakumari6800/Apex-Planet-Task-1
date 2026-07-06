@@ -1,0 +1,151 @@
+/* ===========================
+   Task 2: Style the Webpage Using CSS
+   Objective: Apply styling with CSS
+   =========================== */
+
+/* --- General Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* --- Header --- */
+header {
+  background-color: #2e7d6b;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* --- Navigation --- */
+nav {
+  background-color: #1b5e50;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px;
+}
+
+nav a {
+  color: #a8d8cc;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* --- Main Content --- */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* --- Sections --- */
+section {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  font-size: 1.6rem;
+  color: #2e7d6b;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #a8d8cc;
+  padding-bottom: 8px;
+}
+
+/* --- Image --- */
+#about img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin: 15px auto;
+  border-radius: 8px;
+  border: 3px solid #2e7d6b;
+  object-fit: cover;
+}
+
+/* --- Lists --- */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 1rem;
+}
+
+ul li::before {
+  content: "✅ ";
+}
+
+/* --- Links --- */
+a {
+  color: #2e7d6b;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- Button (Task 3) --- */
+button {
+  background-color: #2e7d6b;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #1b5e50;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2e7d6b;
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
